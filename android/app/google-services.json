@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "980717898626",
+    "project_id": "ecourier-service",
+    "storage_bucket": "ecourier-service.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980717898626:android:bd667e1bd5f5b32898dd9b",
+        "android_client_info": {
+          "package_name": "com.example.rcourier_service"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBboOjbaeY-zA-Sc56awqc_CW4IbzG0d5k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980717898626:android:7ddae6aef7855a4198dd9b",
+        "android_client_info": {
+          "package_name": "com.haris.fastSupply"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBboOjbaeY-zA-Sc56awqc_CW4IbzG0d5k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
